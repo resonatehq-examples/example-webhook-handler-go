@@ -41,7 +41,7 @@ brew install resonatehq/tap/resonate
 resonate dev
 ```
 
-Other install paths: <https://docs.resonatehq.io/get-started/install>.
+Other install paths: <https://docs.resonatehq.io/get-started/quickstart>.
 
 ## Setup
 
@@ -107,7 +107,7 @@ example-webhook-handler-go/
 ## Next steps
 
 - [Get started](https://docs.resonatehq.io/get-started) — install paths + first-program walkthrough.
-- [Durable execution concepts](https://docs.resonatehq.io/concepts) — how promise IDs become idempotency keys.
+- [Durable execution concepts](https://docs.resonatehq.io/learn/durable-execution) — how promise IDs become idempotency keys.
 - [`example-hello-world-go`](https://github.com/resonatehq-examples/example-hello-world-go) — the simplest possible Resonate program in Go.
 
 ## Community
